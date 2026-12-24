@@ -25,7 +25,7 @@ from aiogram.types import (
 
 # ============================ НАСТРОЙКИ ============================
 
-BOT_TOKEN = os.getenv("BOT_TOKEN", "ВСТАВЬТЕ_ТОКЕН_СЮДА")
+BOT_TOKEN = os.getenv("BOT_TOKEN", "9290386868:AAFB1c_pcO4TIWIK1EnLebzuZqdqs8W8FDA")
 FAMILY_NAME = "Семья Rodina RP"
 COIN_RATE = 50_000          # 1 монета = 50 000 игровой валюты
 ACTIVE_SECONDS = 15 * 60    # окно активности для статуса online
